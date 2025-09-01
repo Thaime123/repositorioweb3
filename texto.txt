@@ -2,4 +2,8 @@ creacion de un archivo
 hola 
 
 estamos en clase de web 3
-ESTO ES UNA PRUEBA
+esto es una prueba de git
+se adiciona una nueva linea
+
+
+
